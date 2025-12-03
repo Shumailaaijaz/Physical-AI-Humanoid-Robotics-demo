@@ -1,0 +1,2 @@
+# Python dependencies for CLI
+requests~=2.31.0

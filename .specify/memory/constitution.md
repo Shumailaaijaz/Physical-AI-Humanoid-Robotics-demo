@@ -1,55 +1,48 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!-- Sync Impact Report:
+Version change: 2.1.1 -> 2.2.0 (MINOR: New core principles added)
+Modified principles:
+- [PRINCIPLE_1_NAME] -> I. Clean Code
+- [PRINCIPLE_2_NAME] -> II. Test-Driven Development (TDD)
+- [PRINCIPLE_3_NAME] -> III. Security by Design
+- [PRINCIPLE_4_NAME] -> IV. Performance and Scalability
+- [PRINCIPLE_5_NAME] -> V. Observability
+Added sections: None
+Removed sections: None
+Templates requiring updates:
+- .specify/templates/plan-template.md: ✅ updated
+- .specify/templates/spec-template.md: ✅ updated
+- .specify/templates/tasks-template.md: ✅ updated
+- .specify/templates/commands/sp.constitution.md: ✅ updated
+Follow-up TODOs: RATIFICATION_DATE (Original adoption date is unknown. Needs to be determined.)
+-->
+# Unified Book Project Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Clean Code
+Code MUST be clean, readable, and maintainable. Follow established coding standards and best practices. Avoid unnecessary complexity.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Test-Driven Development (TDD)
+All new features and bug fixes MUST be implemented using a Test-Driven Development approach. Tests MUST be written before implementation code, ensuring failures before passing. A Red-Green-Refactor cycle is strictly enforced.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Security by Design
+Security considerations MUST be integrated from the outset. All code MUST adhere to security best practices. Regular security audits and vulnerability scans are required.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Performance and Scalability
+Applications MUST meet defined performance metrics and be designed for scalability. Performance testing is required for critical paths.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Observability
+All services MUST provide adequate logging, metrics, and tracing for monitoring and debugging. Alerts MUST be configured for critical issues.
 
-### [PRINCIPLE_6_NAME]
+## Technical Constraints
 
+All code for the Unified Book Project MUST be developed using Claude Code and Spec-Kit Plus. The primary programming language will be Python. Dependencies MUST be managed with `pip` and `requirements.txt`. Development environment consistency is enforced via virtual environments.
 
-[PRINCIPLE__DESCRIPTION]
+## Development Workflow
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
-
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+All development MUST occur on feature branches. Code reviews are mandatory for all changes, requiring at least one approval before merging to `main`. CI/CD pipelines MUST pass for all merges.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+This constitution outlines the guiding principles and practices for the Unified Book Project. Any amendments require a formal proposal, team review, and majority approval. All project members are responsible for adhering to these principles. Non-compliance will be addressed through code reviews and team discussions.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 2.2.0 | **Ratified**: TODO(RATIFICATION_DATE): Original adoption date is unknown. Needs to be determined. | **Last Amended**: 2025-12-03
